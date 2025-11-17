@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "mobile",
+    "slug": "mobile",
+    "version": "1.0.0",
+    "sdkVersion": "54.0.0",
+    "platforms": ["ios", "android", "web"],
+    "entryPoint": "node_modules/expo/AppEntry.js",
+    "assetBundlePatterns": [
+      "assets/**/*"
+    ]
+  }
+}
